@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seleção de Estilo de Filme Favorito</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Exercício: Selecione seu Estilo de Filme Favorito</h1>
+    <section>
+        <h2>Opções de Filmes:</h2>
+        <ol>
+            <li>Ação</li>
+            <li>Comédia</li>
+            <li>Drama</li>
+            <li>Terror</li>
+            <li>Ficção Científica</li>
+            <li>Romance</li>
+        </ol>
+    </section>
+    <section>
+        <label for="filme-select">Escolha seu filme favorito:</label>
+        <select id="filme-select">
+            <option value="">Selecione uma opção</option>
+            <option value="1">Ação</option>
+            <option value="2">Comédia</option>
+            <option value="3">Drama</option>
+            <option value="4">Terror</option>
+            <option value="5">Ficção Científica</option>
+            <option value="6">Romance</option>
+        </select>
+        <button id="confirmar">Confirmar Seleção</button>
+    </section>
+    <div id="resultado"></div>
+    <script src="script.js"></script>
+</body>
+</html>
